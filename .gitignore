@@ -424,3 +424,8 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Real tenant config must never be committed
+tenants.json
+**/tenants.json
+!**/tenants.example.json

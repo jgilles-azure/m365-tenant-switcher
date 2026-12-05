@@ -1,0 +1,41 @@
+{
+  "defaults": {
+    "timeoutMinutes": 30,
+    "graphScopes": [
+      "User.Read.All",
+      "Group.Read.All",
+      "Directory.Read.All",
+      "Organization.Read.All",
+      "AuditLog.Read.All"
+    ]
+  },
+  "tenants": [
+    {
+      "name": "Contoso Ltd",
+      "abbreviation": "CON",
+      "primaryDomain": "contoso.onmicrosoft.com",
+      "tenantId": "",
+      "adminUpn": "admin@contoso.onmicrosoft.com",
+      "spoAdminUrl": "https://contoso-admin.sharepoint.com",
+      "notes": "Fictional demo tenant. Replace with your own."
+    },
+    {
+      "name": "Fabrikam Inc",
+      "abbreviation": "FAB",
+      "primaryDomain": "fabrikam.onmicrosoft.com",
+      "tenantId": "",
+      "adminUpn": "admin@fabrikam.onmicrosoft.com",
+      "spoAdminUrl": "https://fabrikam-admin.sharepoint.com",
+      "notes": "Fictional demo tenant."
+    },
+    {
+      "name": "Northwind Traders",
+      "abbreviation": "NWT",
+      "primaryDomain": "northwindtraders.onmicrosoft.com",
+      "tenantId": "",
+      "adminUpn": "",
+      "delegated": true,
+      "notes": "Fictional demo tenant managed through partner delegated access (GDAP): Exchange uses -DelegatedOrganization."
+    }
+  ]
+}
